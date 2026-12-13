@@ -1,0 +1,32 @@
+[
+  {
+    "id": "rule_1",
+    "tag": "camera_pan",
+    "text": "Maintain steady tripod-like camera pan, natural daylight consistency, zero morphing artifacts."
+  },
+  {
+    "id": "rule_2",
+    "tag": "keyframe_transition",
+    "text": "Interpolate smooth physical motion between first_frame and last_frame while preserving object geometry."
+  },
+  {
+    "id": "rule_3",
+    "tag": "hardware_scene",
+    "text": "Keep technical hardware, wires, and desk surfaces sharp with subtle cinematic lighting."
+  },
+  {
+    "id": "rule_1797142698183",
+    "tag": "chat_learned",
+    "text": "Keep steady camera glide and sharp hardware details"
+  },
+  {
+    "id": "rule_1797143366333",
+    "tag": "chat_learned",
+    "text": "Maintain steady roadside camera position, smooth forward vehicle and pedestrian motion, and consistent street lighting without warping"
+  },
+  {
+    "id": "rule_1797144803791",
+    "tag": "chat_learned",
+    "text": "Keep camera static on the roadside, interpolate smooth forward movement of vehicles and pedestrians between consecutive frames, and preserve road lanes and building shapes"
+  }
+]
